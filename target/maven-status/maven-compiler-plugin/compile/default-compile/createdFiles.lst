@@ -1,0 +1,6 @@
+fact\it\quadquiz\dtos\AnswerCheckDto.class
+fact\it\quadquiz\services\QuizService.class
+fact\it\quadquiz\controllers\QuizController.class
+fact\it\quadquiz\dtos\QuestionDto.class
+fact\it\quadquiz\dtos\AnswerResultDto.class
+fact\it\quadquiz\QuadQuizApplication.class
